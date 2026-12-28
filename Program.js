@@ -38,8 +38,8 @@ class Bots extends Bakery {
 
 Bakery.customers();
 Bakery.accountants();
-Bots.artificial_intelligence() {}
-Bots.human_companions() {}
+Bots.artificial_intelligence();
+Bots.human_companions();
 
 /**
 
