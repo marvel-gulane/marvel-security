@@ -20,6 +20,18 @@ class Mothers extends Bakery {
   //Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
 }
 
+class Environments extends Bakery() {
+  static functions() {}
+  static weathers() {}
+  static emergencies() {}
+  static response_medics() {}
+  static math_algorithms_calculations() {}
+  static math_economy_developments() {}
+  static sources_water_supplies() {}
+  static sources_food_supplies() {}
+  static sources_equipments_supplies() {}
+}
+
 Bakery.customers();
 Bakery.accountants();
 // Bread.debts(); instead Bakery.debts(N);
