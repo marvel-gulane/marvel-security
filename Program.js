@@ -15,9 +15,6 @@ class Mothers extends Bakery {
   static marvelous() { }
   static artificial_intelligence_companions() { }
   static good_hackers() { }
-
-  //Type : bad - ghacker = "good hacker" - intentions are good but the outputs are evils with same mathematecal formula".
-  //Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
 }
 
 class Environments extends Bakery {
@@ -33,6 +30,23 @@ class Environments extends Bakery {
   static financial_math_debts_solvers() {}
 }
 
+class Bots extends Bakery {
+  static bot_functions() {}
+  static artificial_intelligence() {}
+  static human_companions() {}
+}
+
 Bakery.customers();
 Bakery.accountants();
-// Bread.debts(); instead Bakery.debts(N);
+Bots.artificial_intelligence() {}
+Bots.human_companions() {}
+
+/**
+
+Type : bad - ghacker = "good hacker" - intentions are good but the outputs are evils with same mathematecal formula".
+Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
+
+Bread.debts(); instead Bakery.debts(N);
+
+**/
+
