@@ -1,7 +1,18 @@
+
+/**
+Type : bad - ghacker = "good hacker" - intentions are good but the outputs are evils with same mathematecal formula".
+Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
+Bread.debts(); instead Bakery.debts(N);
+**/
+
+
 class Bakery {
   static customers() { }
   static accountants() { }
-
+  static protections() {}
+  static information_security() {}
+  static employee_insurances() {}
+  static sources() {}
 }
 
 class Bread extends Bakery {
@@ -61,17 +72,20 @@ class Human_Body_Alchemy extends Bakery {
   static dna_x_y_chromosomes_alignment_algorithm_fix() {}
 }
 
+class Kitchens extends Bakery {
+  static functions() {}
+  static developments() {}
+  static sources() {}
+}
+
+class Brain_Activity extends Bakery {
+  static functions() {}
+  static developments() {}
+  static fixer_algorithms() {}
+  static dna_fix_regenerations() {}
+}
+
 Bakery.customers();
 Bakery.accountants();
 Bots.artificial_intelligence();
 Bots.human_companions();
-
-/**
-
-Type : bad - ghacker = "good hacker" - intentions are good but the outputs are evils with same mathematecal formula".
-Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
-
-Bread.debts(); instead Bakery.debts(N);
-
-**/
-
