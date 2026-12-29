@@ -36,6 +36,22 @@ class Bots extends Bakery {
   static human_companions() {}
 }
 
+class Government extends Bakery {
+  static functions_agencies() {}
+  static protocols() {}
+  static information_security() {}
+  static transportations_public_sectors() {}
+  static transportations_private_sectors() {}
+}
+
+class Programs extends Bakery {
+  static code_protocols() {}
+  static fault_code_debugger() {}
+  static false_positives() {}
+  static hardware_trojan_programs_corrections() {}
+}
+
+
 Bakery.customers();
 Bakery.accountants();
 Bots.artificial_intelligence();
