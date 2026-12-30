@@ -1,11 +1,3 @@
-
-/**
-Type : bad - ghacker = "good hacker" - intentions are good but the outputs are evils with same mathematecal formula".
-Type : good - ghacker = "good hacker" - intentions are good but the outputs are goods with same mathematical formulas".
-Bread.debts(); instead Bakery.debts(N);
-**/
-
-
 class Bakery {
   static customers() { }
   static accountants() { }
@@ -85,7 +77,37 @@ class Brain_Activity extends Bakery {
   static dna_fix_regenerations() {}
 }
 
+class Black_Budgets_For_Marvels extends Bakery {
+  static functions() {}
+  static algorithms() {}
+  static budgets() {}
+  static automated_systems_algorithms() {}
+  static hourly_cashouts() {}
+  static income_hourly() {}
+}
+
+class Black_Budgets_For_Marvel {
+  static functions() {}
+  static algorithms() {}
+  static budgets() {}
+  static automated_systems_algorithms() {}
+  static hourly_cashouts() {}
+  static income_hourly() {}
+}
+
+
 Bakery.customers();
 Bakery.accountants();
 Bots.artificial_intelligence();
 Bots.human_companions();
+
+Black_Budgets_For_Marvel.functions();
+Black_Budgets_For_Marvels.functions();
+
+Black_Budgets_For_Marvel.algorithms();
+Black_Budgets_For_Marvels.algorithms();
+
+Black_Budgets_For_Marvel.automated_systems_algorithms();
+Black_Budgets_For_Marvels.income_hourly();
+Black_Budgets_For_Marvel.income_hourly();
+
